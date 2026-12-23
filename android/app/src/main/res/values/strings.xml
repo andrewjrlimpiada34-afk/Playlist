@@ -1,0 +1,5 @@
+<resources>
+    <string name="widget_description">Your current song and playback controls</string>
+    <string name="widget_open">Open Playlist player</string>
+    <string name="widget_toggle">Play or pause</string>
+</resources>

@@ -1,0 +1,71 @@
+# ==============================================================================
+# Playlist — Git Ignore Rules (Security & Build Hygiene)
+# ==============================================================================
+
+# Secrets, credentials, and signing material (NEVER commit)
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+*.mobileprovision
+key.properties
+**/key.properties
+local.properties
+**/local.properties
+google-services.json
+GoogleService-Info.plist
+*secret*
+*credentials*
+
+# Build outputs & installers (distribute compiled binaries via GitHub Releases)
+/build/
+/coverage/
+*.apk
+*.aab
+*.ipa
+*.symbols
+app.*.symbols
+app.*.map.json
+/android/app/debug
+/android/app/profile
+/android/app/release
+/installer/output/
+
+# Flutter / Dart / Pub caches
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+
+# IDEs & Editors
+*.iml
+*.ipr
+*.iws
+.idea/
+.vscode/
+.atom/
+*.swp
+*.swo
+*~
+
+# OS & Miscellaneous
+.DS_Store
+Thumbs.db
+desktop.ini
+*.class
+*.log
+*.pyc
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
